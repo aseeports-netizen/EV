@@ -1,0 +1,6 @@
+# view AndroidManifest.xml #generated:32
+-keep class com.easyvictory.mods.MainActivity { <init>(...); }
+
+# view AndroidManifest.xml #generated:47
+-keep class com.easyvictory.mods.Menu { <init>(...); }
+
