@@ -34,7 +34,7 @@
 // Auth panel URL & request parameters
 #define MOD_PANEL_URL "https://booi-pooi-default-rtdb.firebaseio.com"
 #define MOD_PANEL_GAME "CARROM POOL"
-#define MOD_PANEL_SALT "Vm8Lk7Uj2JmsjCPVPVjrLa7zgfx3uz9E"
+#define MOD_PANEL_SALT "U9l8LEozO2BnZUxWOIyefiih1Kgr51pJMmQiiG9e"
 #define MOD_PANEL_PARAM_GAME "game"
 #define MOD_PANEL_PARAM_KEY "user_key"
 #define MOD_PANEL_PARAM_SERIAL "serial"
