@@ -31,7 +31,7 @@
 #define MOD_BUY_KEY_URL "https://t.me/ROYALENGINE_09"
 #define MOD_FREE_KEY_URL "https://t.me/ROYALENGINE_09"
 
-Auth panel URL & request parameters
+// Auth panel URL & request parameters
 #define MOD_PANEL_URL "https://venomkey.com/connect"
 #define MOD_PANEL_GAME "PUBG"
 #define MOD_PANEL_SALT "Vm8Lk7Uj2JmsjCPVPVjrLa7zgfx3uz9E"
