@@ -8,7 +8,7 @@
 // ============================================================================
 
 // Login gate: true = show key login screen, false = skip login and unlock directly
-#define MOD_LOGIN_ENABLED false
+#define MOD_LOGIN_ENABLED true
 
 // Mod identity & UI labels (@HwMods | @GoToHellxD)
 #define MOD_NAME "ROYAL ENGINE"
@@ -32,8 +32,8 @@
 #define MOD_FREE_KEY_URL "https://t.me/ROYALENGINE_09"
 
 // Auth panel URL & request parameters
-#define MOD_PANEL_URL "https://evloader.top/connect"
-#define MOD_PANEL_GAME "PUBG"
+#define MOD_PANEL_URL "https://booi-pooi-default-rtdb.firebaseio.com"
+#define MOD_PANEL_GAME "CARROM POOL"
 #define MOD_PANEL_SALT "Vm8Lk7Uj2JmsjCPVPVjrLa7zgfx3uz9E"
 #define MOD_PANEL_PARAM_GAME "game"
 #define MOD_PANEL_PARAM_KEY "user_key"
