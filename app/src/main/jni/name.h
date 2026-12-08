@@ -38,7 +38,7 @@
 #define MOD_PANEL_PARAM_GAME "game"
 #define MOD_PANEL_PARAM_KEY "user_key"
 #define MOD_PANEL_PARAM_SERIAL "serial"
-#define MOD_PANEL_EXTRA_PARAMS "976"
+#define MOD_PANEL_EXTRA_PARAMS ""
 
 // Target game shared library
 #define MOD_TARGET_GAME_LIB "libgame.so"
