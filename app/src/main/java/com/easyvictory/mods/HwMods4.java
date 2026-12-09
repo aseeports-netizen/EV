@@ -16,7 +16,8 @@ public class HwMods4 extends HwMods3 {
     private float mTranslate;
     private float colorSpeed;
     private float colorSpace;
-    private int[] colors = {0xFFFF2B22, 0xFFFF7F22, 0xFFEDFF22, 0xFF22FF22, 0xFF22F4FF, 0xFF2239FF, 0xFF5400F7};
+    // All seven rainbow stops use the same light-cyan shade.
+    private int[] colors = {0xFF80DEFF, 0xFF80DEFF, 0xFF80DEFF, 0xFF80DEFF, 0xFF80DEFF, 0xFF80DEFF, 0xFF80DEFF};
     private LinearGradient mLinearGradient;
 
     public HwMods4(Context context) {
