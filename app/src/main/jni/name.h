@@ -29,7 +29,7 @@
 #define MOD_TELEGRAM_HANDLE "@ROYALENGINE_09"
 #define MOD_TELEGRAM_CHANNEL "https://t.me/ROYALENGINE_09"
 #define MOD_BUY_KEY_URL "https://t.me/ROYALENGINE_09"
-#define MOD_FREE_KEY_URL "https://t.me/ROYALENGINE_09"
+#define MOD_FREE_KEY_URL "https://t.me/royalengine_king_bot"
 
 // Auth panel URL & request parameters
 #define MOD_PANEL_URL "https://royalengine.whf.bz/connect"
